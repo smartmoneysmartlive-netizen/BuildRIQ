@@ -7,7 +7,7 @@ const projects = [
   { no: "01", name: "FundedNaija", type: "Trading technology · Fintech", desc: "A prop trading experience designed around clear challenges, trader journeys and a confident digital identity.", tags: ["Fintech", "Trading platform", "Dashboard"] },
   { no: "02", name: "EscrowMe", type: "Marketplace · Payments", desc: "A safer way for buyers and sellers to transact, with protected payments and transparent transaction progress.", tags: ["Marketplace", "Escrow", "Payments"] },
   { no: "03", name: "PayPlan", type: "Personal finance · SaaS", desc: "A payday companion that brings salary planning, bills and subscription tracking into one simple experience.", tags: ["Personal finance", "SaaS", "Mobile-first"] },
-  { no: "04", name: "Kapital Desk", type: "Financial intelligence · Media", desc: "A financial intelligence and market media concept connecting market coverage, research and broker discovery.", tags: ["Market intelligence", "Media", "Research"]undefined }
+  { no: "04", name: "Kapital Desk", type: "Financial intelligence · Media", desc: "A financial intelligence and market media concept connecting market coverage, research and broker discovery.", tags: ["Market intelligence", "Media", "Research"] }
 ];
 
 export default function Home() {
